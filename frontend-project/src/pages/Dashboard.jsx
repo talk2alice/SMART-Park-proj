@@ -83,7 +83,7 @@ const Dashboard = () => {
         <div className="bg-white rounded-lg shadow-md p-6">
           <h2 className="text-2xl font-bold text-gray-800 mb-4">System Information</h2>
           <ul className="space-y-3 text-gray-700">
-            <li><span className="font-semibold">System:</span> SmartPark EPMS</li>
+            <li><span className="font-semibold">System:</span> SConnect </li>
             <li><span className="font-semibold">Version:</span> 1.0.0</li>
             <li><span className="font-semibold">Purpose:</span> Employee Payroll Management</li>
             <li><span className="font-semibold">Location:</span> Rubavu District, Rwanda</li>
@@ -93,13 +93,13 @@ const Dashboard = () => {
         <div className="bg-white rounded-lg shadow-md p-6">
           <h2 className="text-2xl font-bold text-gray-800 mb-4">Quick Actions</h2>
           <div className="space-y-2">
-            <a href="/employees" className="block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
+            <a href="/employees" className="block bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition">
               Add New Employee
             </a>
-            <a href="/departments" className="block bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition">
+            <a href="/departments" className="block bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
               Add New Department
             </a>
-            <a href="/salaries" className="block bg-purple-600 text-white px-4 py-2 rounded hover:bg-purple-700 transition">
+            <a href="/salaries" className="block bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition">
               Create Salary Record
             </a>
             <a href="/reports" className="block bg-orange-600 text-white px-4 py-2 rounded hover:bg-orange-700 transition">

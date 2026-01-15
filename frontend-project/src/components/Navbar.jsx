@@ -16,11 +16,11 @@ const Navbar = () => {
   }
 
   return (
-    <nav className="bg-gradient-to-r from-blue-600 to-teal-600 text-white shadow-lg">
+    <nav className="bg-gradient-to-r from-pink-600 to-teal-600 text-white shadow-lg">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-2">
-            <h1 className="text-2xl font-bold">SmartPark EPMS</h1>
+            <h1 className="text-2xl font-bold">SmartPark</h1>
           </div>
 
           <div className="flex items-center space-x-6">
@@ -40,11 +40,11 @@ const Navbar = () => {
               Reports
             </Link>
 
-            <div className="border-l border-blue-300 pl-6">
+            <div className="border-l border-red-300 pl-6">
               <span className="text-sm">Welcome, <span className="font-bold">{user}</span></span>
               <button
                 onClick={handleLogout}
-                className="ml-4 bg-red-600 hover:bg-red-700 px-4 py-2 rounded transition font-semibold"
+                className="ml-4 bg-green-600 hover:bg-green-700 px-4 py-2 rounded transition font-semibold"
               >
                 Logout
               </button>

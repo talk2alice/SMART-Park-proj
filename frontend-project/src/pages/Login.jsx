@@ -46,7 +46,7 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-500 to-teal-600 px-4">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-to-r from-pink-500 to-teal-600 px-4">
       <div className="bg-white rounded-lg shadow-lg p-8 w-full max-w-md">
         <h1 className="text-3xl font-bold text-center text-gray-800 mb-2">SmartPark</h1>
         <p className="text-center text-gray-600 mb-8">Employee Payroll Management System</p>
@@ -85,7 +85,7 @@ const Login = () => {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-blue-600 text-white font-bold py-2 rounded-lg hover:bg-blue-700 transition disabled:opacity-50"
+            className="w-full bg-green-600 text-white font-bold py-2 rounded-lg hover:bg-green-700 transition disabled:opacity-50"
           >
             {loading ? 'Processing...' : (showRegister ? 'Register' : 'Login')}
           </button>

@@ -3,7 +3,7 @@
 ## 📋 Project Overview
 
 **Project Name:** SmartPark Employee Payroll Management System (EPMS)
-**Developed By:** Gfit Elite
+**Developed By:** Alice Mugabekazi
 **Date Completed:** November 12, 2025
 **Location:** Rubavu District, Western Province, Rwanda
 **Status:** ✅ COMPLETE AND READY FOR USE
